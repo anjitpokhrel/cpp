@@ -1,13 +1,13 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
- int main()
- {
+int main()
+{
     int n;
+    cout << "enter no of lines";
     cin >> n;
-    cout<<"enter no of lines";
-    for(int i=0;i<n;i++)
+    for (int i = 0; i < n; i++)
     {
-      cout<< "Hello, World!" << endl;
+        cout << "Hello, World!" << endl;
     }
     return 0;
- }
+}
