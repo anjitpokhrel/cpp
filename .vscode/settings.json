@@ -1,0 +1,7 @@
+
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "cpp": "cd $dir; if ($?) { g++ $fileName -o \"$workspaceRoot\\build\\$fileNameWithoutExt.exe\" }; if ($?) { & \"$workspaceRoot\\build\\$fileNameWithoutExt.exe\" }"
+    }
+}
