@@ -10,6 +10,7 @@ int main()
     cin >> teaBags;
 
     if (teaBags < 10)
+    //if no of bags is less than 10 then add extra bags to total num of bags u have and make total bags=10
     {
         extraBags = 10 - teaBags;
         teaBags += extraBags;
@@ -23,6 +24,7 @@ int main()
     }
     else
     {
+        
         cout << "You already have more than 10 bags." << endl;
     }
 
