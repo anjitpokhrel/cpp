@@ -1,17 +1,30 @@
-#include<iostream>
+
+#include <iostream>
 using namespace std;
+
 int main()
 {
     int teaBags;
-    cout<<"enter no. of bags u have:";
-    cin>>teaBags;
-    if( teaBags<10){
-        teaBags+=5;
-        cout<<"now u have total :"<<teaBags<<endl;
+    int extraBags;
+    cout << "Enter no. of bags you have: ";
+    cin >> teaBags;
 
+    if (teaBags < 10)
+    {
+        extraBags = 10 - teaBags;
+        teaBags += extraBags;
+
+        cout << "Added bags: " << extraBags << endl;
+        cout << "Now you have total: " << teaBags << endl;
     }
-    else{
-        cout<<"u have more than 10 bags"<<endl;
+    else if (teaBags == 10)
+    {
+        cout << "You already have 10 bags." << endl;
     }
+    else
+    {
+        cout << "You already have more than 10 bags." << endl;
+    }
+
     return 0;
 }
