@@ -16,6 +16,5 @@ int main()
         cout<< "u have less than 10 bags so u dont get any badge"<<endl;
     }
 
-
     return 0;
 }
