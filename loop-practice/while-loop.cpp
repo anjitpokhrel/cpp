@@ -11,10 +11,10 @@ int main()
     // while loop
     while (teacups > 0)
     {
-
+        teacups--;
         cout << "serving a cup of tea\n"
              << teacups << " remanning" << endl;
-        teacups--;
+        
     }
 
     return 0;
