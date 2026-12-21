@@ -3,15 +3,11 @@
 
 using namespace std;
 
-int main()
-{
-    string teaOrder;
-    cout << "enter ur tea order";
-    getline(cin, teaOrder);
-    if (teaOrder == "green tea")
-    {
-        cout << "u get a GREEN tea" << endl;
-    }
+int main(){
+int teacups ;
+cout<<"enter the num of tea cups to serve:";
+cin
+
 
     return 0;
 }
