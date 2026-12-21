@@ -13,7 +13,7 @@ int main()
     {
 
         cout << "serving a cup of tea\n"
-             << teacups << "remanning" << endl;
+             << teacups << " remanning" << endl;
         teacups--;
     }
 
