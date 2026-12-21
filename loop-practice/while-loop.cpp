@@ -6,7 +6,10 @@ using namespace std;
 int main(){
 int teacups ;
 cout<<"enter the num of tea cups to serve:";
-cin
+cin>>teacups;
+// while loop
+cout<<"serving a cup of tea\n"<< teacups<<"remanning"<<endl;
+
 
 
     return 0;
